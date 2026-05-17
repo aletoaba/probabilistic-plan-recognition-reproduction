@@ -1,2 +1,3 @@
-(pickup a)
-; cost = 1 (unit cost)
+(pickup crate1 depot1 hoist1)
+(stack crate1 crate2 hoist1)
+; cost = 2 (unit cost)

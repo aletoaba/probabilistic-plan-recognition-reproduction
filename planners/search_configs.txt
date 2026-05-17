@@ -1,0 +1,3 @@
+astar(lmcut())
+astar(blind())
+lazy_greedy(ff())

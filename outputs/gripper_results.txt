@@ -1,0 +1,38 @@
+===== COMPILER OUTPUT =====
+
+
+Starting compiler...
+
+Compiler completed successfully.
+
+Generated files:
+
+domains\gripper\domain_modified.pddl
+domains\gripper\problem_compliant.pddl
+domains\gripper\problem_noncompliant.pddl
+
+
+
+===== SCORING OUTPUT =====
+
+
+===================================
+PROBABILISTIC PLAN RECOGNITION
+===================================
+
+Running domain: gripper
+
+{'solved': True, 'plan_cost': 5, 'runtime': 0.35671305656433105, 'raw_output': "INFO     planner time limit: None\nINFO     planner memory limit: None\n\nINFO     Running translator.\nINFO     translator stdin: None\nINFO     translator time limit: None\nINFO     translator memory limit: None\nINFO     translator command line string: 'C:\\Users\\kabel\\AppData\\Local\\Programs\\Python\\Python311\\python.exe' -m translate 'domains\\gripper\\domain_modified.pddl' 'domains\\gripper\\problem_compliant.pddl' --sas-file output.sas\nWarning! SIGXCPU is not available on your platform. This means that the planner cannot be gracefully terminated when using a time limit, which, however, is probably supported on your platform anyway.\nParsing...\nParsing: [0.016s CPU, 0.003s wall-clock]\nNormalizing task... [0.000s CPU, 0.000s wall-clock]\nInstantiating...\nGenerating Datalog program... [0.000s CPU, 0.000s wall-clock]\nNormalizing Datalog program...\nNormalizing Datalog program: [0.000s CPU, 0.002s wall-clock]\nPreparing model... [0.000s CPU, 0.000s wall-clock]\nGenerated 24 rules.\nComputing model... [0.000s CPU, 0.002s wall-clock]\n51 relevant atoms\n40 auxiliary atoms\n91 final queue length\n112 total queue pushes\nCompleting instantiation... [0.000s CPU, 0.001s wall-clock]\nInstantiating: [0.000s CPU, 0.005s wall-clock]\nComputing fact groups...\nFinding invariants...\n10 initial candidates\nFinding invariants: [0.000s CPU, 0.001s wall-clock]\nChecking invariant weight... [0.000s CPU, 0.000s wall-clock]\nInstantiating groups... [0.000s CPU, 0.000s wall-clock]\nCollecting mutex groups... [0.000s CPU, 0.000s wall-clock]\nChoosing groups...\n2 uncovered facts\nChoosing groups: [0.000s CPU, 0.000s wall-clock]\nBuilding translation key... [0.000s CPU, 0.000s wall-clock]\nComputing fact groups: [0.000s CPU, 0.001s wall-clock]\nBuilding STRIPS to SAS dictionary... [0.000s CPU, 0.000s wall-clock]\nBuilding dictionary for full mutex groups... [0.000s CPU, 0.000s wall-clock]\nBuilding mutex information...\nBuilding mutex information: [0.000s CPU, 0.000s wall-clock]\nTranslating task...\nProcessing axioms...\nSimplifying axioms... [0.000s CPU, 0.000s wall-clock]\nTranslator axioms removed by simplifying: 0\nProcessing axioms: [0.000s CPU, 0.000s wall-clock]\nTranslating task: [0.000s CPU, 0.001s wall-clock]\n8 effect conditions simplified\n0 implied preconditions added\nDetecting unreachable propositions...\n0 operators removed\n0 axioms removed\n3 propositions removed\nDetecting unreachable propositions: [0.000s CPU, 0.000s wall-clock]\nReordering and filtering variables...\n5 of 5 variables necessary.\n2 of 5 mutex groups necessary.\n18 of 18 operators necessary.\n0 of 0 axiom rules necessary.\nReordering and filtering variables: [0.000s CPU, 0.000s wall-clock]\nTranslator variables: 5\nTranslator derived variables: 0\nTranslator facts: 14\nTranslator goal facts: 2\nTranslator mutex groups: 2\nTranslator total mutex groups size: 6\nTranslator operators: 18\nTranslator axioms: 0\nTranslator task size: 121\nwarning: could not determine peak memory\nWriting output... [0.000s CPU, 0.001s wall-clock]\nDone! [0.016s CPU, 0.012s wall-clock]\ntranslate exit code: 0\n\nINFO     Running search (release).\nINFO     search stdin: output.sas\nINFO     search time limit: None\nINFO     search memory limit: None\nINFO     search command line string: 'C:\\Users\\kabel\\Desktop\\probabilistic-plan-recognition-reproduction\\downward\\builds\\release\\bin\\downward.exe' --search 'astar(lmcut())' --internal-plan-file sas_plan < output.sas\n[t=0.000601s, 816 KB] Search code revision: b9fba250f\n[t=0.000753s, 816 KB] reading input...\n[t=0.001278s, 824 KB] done reading input!\n[t=0.005784s, 1216 KB] Initializing landmark cut heuristic...\n[t=0.005901s, 1216 KB] Building successor generator... done!\n[t=0.006004s, 1220 KB] peak memory difference for successor generator creation: 4 KB\n[t=0.006046s, 1220 KB] time for successor generation creation: 0.000045s\n[t=0.006073s, 1220 KB] Variables: 5\n[t=0.006100s, 1220 KB] FactPairs: 14\n[t=0.006117s, 1220 KB] Bytes per state: 4\n[t=0.006141s, 1220 KB] Conducting best first search with reopening closed nodes, (real) bound = 2147483647\n[t=0.006231s, 1244 KB] New best heuristic value for lmcut: 5\n[t=0.006265s, 1244 KB] g=0, 1 evaluated, 0 expanded\n[t=0.006283s, 1244 KB] f = 5, 1 evaluated, 0 expanded\n[t=0.006304s, 1244 KB] Initial heuristic value for lmcut: 5\n[t=0.006321s, 1244 KB] pruning method: none\n[t=0.006364s, 1244 KB] New best heuristic value for lmcut: 3\n[t=0.006385s, 1244 KB] g=1, 3 evaluated, 1 expanded\n[t=0.006471s, 1244 KB] New best heuristic value for lmcut: 2\n[t=0.006491s, 1244 KB] g=3, 12 evaluated, 5 expanded\n[t=0.006518s, 1244 KB] New best heuristic value for lmcut: 1\n[t=0.006535s, 1244 KB] g=4, 13 evaluated, 6 expanded\n[t=0.006568s, 1244 KB] New best heuristic value for lmcut: 0\n[t=0.006588s, 1244 KB] g=5, 16 evaluated, 7 expanded\n[t=0.006608s, 1244 KB] Solution found!\n[t=0.006625s, 1244 KB] Actual search time: 0.000293s\npick ball1 rooma left (1)\npick ball2 rooma right (1)\nmove rooma roomb (1)\ndrop ball1 roomb left (1)\ndrop ball2 roomb right (1)\n[t=0.006642s, 1252 KB] Plan length: 5 step(s).\n[t=0.006642s, 1252 KB] Plan cost: 5\n[t=0.006642s, 1252 KB] Expanded 8 state(s).\n[t=0.006642s, 1252 KB] Reopened 0 state(s).\n[t=0.006642s, 1252 KB] Evaluated 16 state(s).\n[t=0.006642s, 1252 KB] Evaluations: 16\n[t=0.006642s, 1252 KB] Generated 22 state(s).\n[t=0.006642s, 1252 KB] Dead ends: 0 state(s).\n[t=0.006642s, 1252 KB] Expanded until last jump: 0 state(s).\n[t=0.006642s, 1252 KB] Reopened until last jump: 0 state(s).\n[t=0.006642s, 1252 KB] Evaluated until last jump: 1 state(s).\n[t=0.006642s, 1252 KB] Generated until last jump: 0 state(s).\n[t=0.006642s, 1252 KB] Number of registered states: 16\n[t=0.006642s, 1252 KB] Int hash set load factor: 16/16 = 1.000000\n[t=0.006642s, 1252 KB] Int hash set resizes: 4\n[t=0.006642s, 1252 KB] Search time: 0.000501s\n[t=0.006642s, 1252 KB] Total time: 0.006642s\nSolution found.\nRemove intermediate file output.sas\nsearch exit code: 0\n\n"}
+
+Plan cost: 5
+
+Likelihood: 0.006737946999085467
+
+===================================
+FINAL RESULT
+===================================
+
+Domain: gripper
+Plan cost: 5
+Probability: 0.006737946999085467
+

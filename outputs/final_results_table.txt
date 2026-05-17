@@ -1,0 +1,9 @@
+FINAL EXPERIMENT RESULTS
+========================
+
+gripper         | Cost: 5   | Probability: 0.006738
+blocksworld     | Cost: 4   | Probability: 0.018316
+ferry           | Cost: 3   | Probability: 0.049787
+logistics       | Cost: 1   | Probability: 0.367879
+satellite       | Cost: 4   | Probability: 0.018316
+depots          | Cost: 2   | Probability: 0.135335

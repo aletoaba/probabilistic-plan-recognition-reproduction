@@ -1,17 +1,22 @@
-(define (problem simple-blocks)
+(define (problem bw-problem)
   (:domain blocksworld)
 
-  (:objects
-    a
-  )
+  (:objects a b c)
 
   (:init
     (ontable a)
+    (ontable b)
+    (ontable c)
     (clear a)
+    (clear b)
+    (clear c)
     (handempty)
   )
 
   (:goal
-    (holding a)
+    (and
+      (on a b)
+      (on b c)
+    )
   )
 )
